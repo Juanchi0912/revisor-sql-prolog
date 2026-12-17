@@ -513,4 +513,4 @@ El detalle de la asistencia recibida se documenta en el anexo correspondiente de
 - Repositorio: https://github.com/Juanchi0912/revisor-sql-prolog
 - Dataset original: https://drive.google.com/drive/folders/1mTpF6HLOtkDVSR_whjYBY3q2HjYvbN4m?usp=sharing
 - Carpeta de Google Drive: https://drive.google.com/drive/folders/1OHQIHbgxZampXG59kh2YKNYmiAE4iqrD
-- Video de demostración: https://drive.google.com/file/d/1BADnRIgwxjPf_0D89mPwwgRm-MQ9ZII3/view?usp=sharing
+- Video de demostración: https://drive.google.com/file/d/1xrI1lhebiz0B5m8KP7TwOo3C6IkwVtqN/view?usp=sharing
