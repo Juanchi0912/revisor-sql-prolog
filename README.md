@@ -38,10 +38,10 @@ Desarrollar y evaluar un sistema declarativo capaz de identificar posibles incon
 | Tecnología | Versión | Propósito |
 |---|---|---|
 | SWI-Prolog | 10.1.13 | Núcleo declarativo del sistema |
-| Python | Verificar versión instalada | Procesamiento, interfaz y evaluación |
-| PySwip | Ver requirements.txt | Comunicación entre Python y Prolog |
-| Pandas | Ver requirements.txt | Procesamiento de datos |
-| Matplotlib | Ver requirements.txt | Generación de gráficas |
+| Python | 3.13.2 | Procesamiento, interfaz y evaluación |
+| PySwip | 0.3.3 | Comunicación entre Python y Prolog |
+| Pandas | 3.1.2 | Procesamiento de datos |
+| Matplotlib | 3.11.2 | Generación de gráficas |
 | SQLite | Incluido en Python | Almacenamiento y ejecución de consultas |
 | Tkinter | Incluido en la instalación utilizada de Python | Interfaz gráfica |
 | Git y GitHub | — | Control de versiones y colaboración |
@@ -167,7 +167,7 @@ Las instrucciones siguientes corresponden a Windows utilizando PowerShell.
 ### 7.1. Clonar el repositorio
 
 ```powershell
-git clone https://github.com/Lucas-Ochoa/revisor-sql-prolog.git
+git clone https://github.com/Juanchi0912/revisor-sql-prolog.git
 cd revisor-sql-prolog
 ```
 
@@ -426,6 +426,20 @@ python scripts/generar_figuras.py
 
 El archivo `pruebas/consultas_etiquetadas.csv` contiene las clasificaciones manuales y debe conservarse para reproducir la evaluación.
 
+### Resultados esperados
+
+Al ejecutar `python scripts/calcular_metricas.py`, el archivo `pruebas/metricas_experimentales.csv` debe contener los mismos valores de la Tabla 3 del artículo (45 consultas evaluadas, 5 excluidas):
+
+| Condición | VP | VN | FP | FN | Exactitud | Precisión | Sensibilidad | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Línea base (ejecución SQL) | 0 | 26 | 0 | 19 | 57,78 % | No definida | 0 % | 0 % |
+| A1 (SQL, estricto) | 4 | 26 | 0 | 15 | 66,67 % | 100 % | 21,05 % | 34,78 % |
+| A2 (SQL, preventivo) | 18 | 22 | 4 | 1 | 88,89 % | 81,82 % | 94,74 % | 87,80 % |
+| B1 (pregunta + SQL, estricto) | 9 | 26 | 0 | 10 | 77,78 % | 100 % | 47,37 % | 64,29 % |
+| B2 (pregunta + SQL, preventivo) | 19 | 22 | 4 | 0 | 91,11 % | 82,61 % | 100 % | 90,48 % |
+
+Los casos de ejemplo de la Tabla 4 del artículo (P42, P25, P44 y P08) pueden verificarse en `pruebas/detalle_clasificacion.csv` (modalidad B, criterio preventivo).
+
 ### Archivos experimentales
 
 | Archivo | Contenido |
@@ -496,7 +510,7 @@ El detalle de la asistencia recibida se documenta en el anexo correspondiente de
 
 ## 20. Enlaces del proyecto
 
-- Repositorio: https://github.com/Lucas-Ochoa/revisor-sql-prolog
+- Repositorio: https://github.com/Juanchi0912/revisor-sql-prolog
 - Dataset original: https://drive.google.com/drive/folders/1mTpF6HLOtkDVSR_whjYBY3q2HjYvbN4m?usp=sharing
 - Carpeta de Google Drive: https://drive.google.com/drive/folders/1OHQIHbgxZampXG59kh2YKNYmiAE4iqrD
 - Video de demostración: https://drive.google.com/file/d/1BADnRIgwxjPf_0D89mPwwgRm-MQ9ZII3/view?usp=sharing
